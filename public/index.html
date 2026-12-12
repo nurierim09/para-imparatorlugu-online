@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Para İmparatorluğu Online</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <main class="shell">
+    <header><div class="crown">♛</div><div><p class="eyebrow">ÇOK OYUNCULU EKONOMİ STRATEJİSİ</p><h1>Para İmparatorluğu</h1><p class="sub">Servetini kur. Piyasayı oku. İmparatorluğunu büyüt.</p></div></header>
+    <section id="entry" class="panel">
+      <h2>Oyuna katıl</h2>
+      <label>Oyuncu adı<input id="name" maxlength="20" placeholder="Adını yaz"></label>
+      <div class="actions"><button id="create">Yeni oda oluştur</button><div class="join"><input id="roomCode" maxlength="6" placeholder="ODA KODU"><button id="join">Odaya katıl</button></div></div>
+      <p id="entryError" class="error"></p>
+    </section>
+    <section id="game" class="hidden">
+      <div class="topline panel"><div><span class="eyebrow">ODA KODU</span><strong id="code"></strong></div><div><span class="eyebrow">TUR</span><strong id="round">Lobi</strong></div><button id="copy">Kodu kopyala</button></div>
+      <section class="panel"><div class="section-title"><h2>Oyuncular</h2><span id="playerCount" class="pill">0/4</span></div><div id="players" class="players"></div><p id="lobbyHint" class="sub"></p><button id="start" class="hidden">Oyunu başlat</button></section>
+      <section id="market" class="panel hidden"><div class="section-title"><h2>Yatırım kararın</h2><span class="pill">Kararların gizli</span></div><p id="event" class="sub"></p><div id="choices" class="choices"></div><button id="submit" disabled>Kararımı kilitle</button><p id="choiceStatus" class="sub"></p></section>
+      <section id="results" class="panel hidden"><h2>Tur sonuçları</h2><div id="resultList"></div></section>
+    </section>
+    <p class="foot">İlk sürüm · 4 oyuncu · 10 tur · Oyun kararları sunucuda işlenir</p>
+  </main>
+  <script src="/socket.io/socket.io.js"></script><script src="/app.js"></script>
+</body></html>
